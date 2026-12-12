@@ -1,5 +1,4 @@
-# AI adaptation of course reference assignment2_solutions.zip/check_CN.py.
-# Uses a sparse tridiagonal solve rather than a dense inverse.
+
 import numpy as np
 from scipy.sparse import diags, eye
 from scipy.sparse.linalg import factorized
