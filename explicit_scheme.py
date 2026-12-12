@@ -1,5 +1,4 @@
-# AI adaptation of course reference Assignment1_solutions.zip/check_explicit.py.
-# Retains the course boundary conditions, which approximate the CIR PDE.
+
 import numpy as np
 from cir_model import bond_exact_price
 
